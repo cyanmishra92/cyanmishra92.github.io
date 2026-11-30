@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-11-23T16:56:15.703Z",
+  "lastRun": "2026-11-30T17:54:26.103Z",
   "threshold": {
     "ratio": 1.2,
     "absoluteDelta": 3
@@ -12,7 +12,7 @@
       "source": 11,
       "externalMax": 15,
       "externalBy": {
-        "semantic-scholar": 11,
+        "semantic-scholar": null,
         "openalex-doi": 15,
         "openalex-author": null
       },
@@ -20,7 +20,7 @@
       "ratio": 1.36
     }
   ],
-  "inSync": 5,
-  "unknown": 17,
+  "inSync": 0,
+  "unknown": 22,
   "scholarUrl": "https://scholar.google.com/citations?user=oizH-wQAAAAJ"
 }
