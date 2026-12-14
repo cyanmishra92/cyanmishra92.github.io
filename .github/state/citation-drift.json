@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-07T17:58:24.363Z",
+  "lastRun": "2026-12-14T23:59:40.058Z",
   "threshold": {
     "ratio": 1.2,
     "absoluteDelta": 3
@@ -10,14 +10,14 @@
       "id": "usas-hpca-2024",
       "title": "Usás: A Sustainable Continuous-Learning Framework for Edge Servers",
       "source": 11,
-      "externalMax": 15,
+      "externalMax": 14,
       "externalBy": {
-        "semantic-scholar": 11,
-        "openalex-doi": 15,
+        "semantic-scholar": 12,
+        "openalex-doi": 14,
         "openalex-author": null
       },
-      "delta": 4,
-      "ratio": 1.36
+      "delta": 3,
+      "ratio": 1.27
     }
   ],
   "inSync": 5,
